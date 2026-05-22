@@ -1,0 +1,8 @@
+{
+  "name": "NullCampus",
+  "description": "Ultra-premium, sophisticated eLearning platform for elite education and luxury tech enthusiasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
